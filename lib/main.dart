@@ -17,10 +17,31 @@ class MainApp extends StatelessWidget {
           centerTitle: true,
           backgroundColor: Colors.blueAccent,
         ),
-        body: Center(
-          child: Text(
-            'Bienvenue dans cet atelier!',
-            style: TextStyle(fontSize: 36, color: Colors.blueAccent),
+        body: Container(
+          alignment: Alignment.topCenter,
+          child: Column(
+            children: [
+              SizedBox(height: 20),
+              Text(
+                'Bienvenu dans cet atelier!',
+                style: TextStyle(
+                  fontSize: 24,
+                  color: Colors.blueAccent,
+                ),
+              ),
+              SizedBox(height: 20),
+              Image.network(
+                'https://images.unsplash.com/photo-1503023345310-bd7c1de61c7d',
+                width: 200,
+              ),
+              SizedBox(height: 20),
+              Text(
+                'Découvrir le monde ',
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 16, color: Colors.blueGrey),
+              ),
+            ],
+            
           ),
         ),
       ),
